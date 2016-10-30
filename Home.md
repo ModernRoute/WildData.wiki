@@ -1,0 +1,1 @@
+Please, take a look into example of library usage here: https://github.com/foxanthony/MeteringDevices/tree/master/Application
